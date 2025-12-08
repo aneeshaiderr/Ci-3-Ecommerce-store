@@ -54,3 +54,5 @@ $route['404_override'] = '';
 $route['translate_uri_dashes'] = TRUE;
 
 $route['product/(:any)'] = 'home/product_details/$1';
+$route['category/(:any)'] = 'product/product_by_cat/$1';
+$route['category/(:any)/(:any)'] = 'product/product_by_cat/$1/$2';

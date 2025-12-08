@@ -1,7 +1,6 @@
 <!doctype html>
 <html class="no-js" lang="zxx">
 
-<!-- Mirrored from html.weblearnbd.net/shofy-prv/shofy/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 15 Oct 2023 08:12:47 GMT -->
 <head>
       <meta charset="utf-8">
       <meta http-equiv="x-ua-compatible" content="ie=edge">
@@ -9,7 +8,6 @@
       <meta name="description" content="">
       <meta name="viewport" content="width=device-width, initial-scale=1">
 
-      <!-- Place favicon.ico in the root directory -->
       <link rel="shortcut icon" type="image/x-icon" href="assets_front/img/logo/favicon.png">
        <?php $this->load->view('front/links'); ?>
 
@@ -32,8 +30,7 @@
                               </svg>
                            </span>
                            <span><a href="#">Home</a></span>
-                           <!-- <span><a href="#">Electronics</a></span>
-                           <span><a href="#">Computers & Tablets</a></span> -->
+
                            <span><?= $arr->pro_name ?></span>
                         </div>
                      </div>
@@ -41,7 +38,6 @@
                </div>
             </div>
          </section>
-         <!-- breadcrumb area end -->
 
          <!-- product details area start -->
          <section class="tp-product-details-area">
@@ -50,51 +46,13 @@
                   <div class="row">
                      <div class="col-xl-7 col-lg-6">
                         <div class="tp-product-details-thumb-wrapper tp-tab d-sm-flex">
-                           <!-- <nav>
-                              <div class="nav nav-tabs flex-sm-column " id="productDetailsNavThumb" role="tablist">
-                                 <button class="nav-link active" id="nav-1-tab" data-bs-toggle="tab" data-bs-target="#nav-1" type="button" role="tab" aria-controls="nav-1" aria-selected="true">
-                                    <img src="assets/img/product/details/nav/product-details-nav-1.jpg" alt="">
-                                 </button>
-                                 <button class="nav-link" id="nav-2-tab" data-bs-toggle="tab" data-bs-target="#nav-2" type="button" role="tab" aria-controls="nav-2" aria-selected="false">
-                                    <img src="assets/img/product/details/nav/product-details-nav-2.jpg" alt="">
-                                 </button>
-                                 <button class="nav-link" id="nav-3-tab" data-bs-toggle="tab" data-bs-target="#nav-3" type="button" role="tab" aria-controls="nav-3" aria-selected="false">
-                                    <img src="assets/img/product/details/nav/product-details-nav-3.jpg" alt="">
-                                 </button>
-                                 <button class="nav-link" id="nav-4-tab" data-bs-toggle="tab" data-bs-target="#nav-4" type="button" role="tab" aria-controls="nav-4" aria-selected="false">
-                                    <img src="assets/img/product/details/nav/product-details-nav-4.jpg" alt="">
-                                 </button>
-                                 <button class="nav-link" id="nav-5-tab" data-bs-toggle="tab" data-bs-target="#nav-5" type="button" role="tab" aria-controls="nav-5" aria-selected="false">
-                                    <img src="assets/img/product/details/nav/product-details-nav-5.jpg" alt="">
-                                 </button>
-                              </div>
-                           </nav> -->
                            <div class="tab-content m-img" id="productDetailsNavContent">
                               <div class="tab-pane fade show active" id="nav-1" role="tabpanel" aria-labelledby="nav-1-tab" tabindex="0">
                                  <div class="tp-product-details-nav-main-thumb">
                                     <img src="uploads/<?= $arr->pro_main_image ?>" alt="">
                                  </div>
                               </div>
-                              <!-- <div class="tab-pane fade" id="nav-2" role="tabpanel" aria-labelledby="nav-2-tab" tabindex="0">
-                                 <div class="tp-product-details-nav-main-thumb">
-                                    <img src="assets/img/product/details/main/product-details-main-2.jpg" alt="">
-                                 </div>
-                              </div>
-                              <div class="tab-pane fade" id="nav-3" role="tabpanel" aria-labelledby="nav-3-tab" tabindex="0">
-                                 <div class="tp-product-details-nav-main-thumb">
-                                    <img src="assets/img/product/details/main/product-details-main-3.jpg" alt="">
-                                 </div>
-                              </div>
-                              <div class="tab-pane fade" id="nav-4" role="tabpanel" aria-labelledby="nav-4-tab" tabindex="0">
-                                 <div class="tp-product-details-nav-main-thumb">
-                                    <img src="assets/img/product/details/main/product-details-main-4.jpg" alt="">
-                                 </div>
-                              </div>
-                              <div class="tab-pane fade" id="nav-5" role="tabpanel" aria-labelledby="nav-5-tab" tabindex="0">
-                                 <div class="tp-product-details-nav-main-thumb">
-                                    <img src="assets/img/product/details/main/product-details-main-5.jpg" alt="">
-                                 </div>
-                              </div> -->
+
                             </div>
                         </div>
                      </div> <!-- col end -->
@@ -114,18 +72,7 @@
                                 <span>Out Stock</span>
                                 <?php endif;?>
                               </div>
-                              <!-- <div class="tp-product-details-rating-wrapper d-flex align-items-center mb-10">
-                                 <div class="tp-product-details-rating">
-                                    <span><i class="fa-solid fa-star"></i></span>
-                                    <span><i class="fa-solid fa-star"></i></span>
-                                    <span><i class="fa-solid fa-star"></i></span>
-                                    <span><i class="fa-solid fa-star"></i></span>
-                                    <span><i class="fa-solid fa-star"></i></span>
-                                 </div>
-                                 <div class="tp-product-details-reviews">
-                                    <span>(36 Reviews)</span>
-                                 </div>
-                              </div> -->
+
                            </div>
                            <p><?= $arr->highlights ?></p>
 
@@ -165,7 +112,7 @@
                                  </div>
                               </div>
                               <?= form_close() ?>
-                              <!-- <button class="tp-product-details-buy-now-btn w-100">Buy Now</button> -->
+
                            </div>
                            <div class="tp-product-details-action-sm">
 
@@ -181,10 +128,7 @@
 
                            </div>
                            <div class="tp-product-details-query">
-                              <!-- <div class="tp-product-details-query-item d-flex align-items-center">
-                                 <span>SKU:  </span>
-                                 <p>NTB7SDVX44</p>
-                              </div> -->
+
                               <div class="tp-product-details-query-item d-flex align-items-center">
                                  <span>Category:  </span>
                                  <p><?= $this->homeModel->category_name($arr->category)?> </p>
@@ -212,8 +156,7 @@
                            <nav>
                               <div class="nav nav-tabs justify-content-center p-relative tp-product-tab" id="navPresentationTab" role="tablist">
                                 <button class="nav-link" id="nav-description-tab" data-bs-toggle="tab" data-bs-target="#nav-description" type="button" role="tab" aria-controls="nav-description" aria-selected="true">Description</button>
-                                <!-- <button class="nav-link active" id="nav-addInfo-tab" data-bs-toggle="tab" data-bs-target="#nav-addInfo" type="button" role="tab" aria-controls="nav-addInfo" aria-selected="false">Additional information</button>
-                                <button class="nav-link" id="nav-review-tab" data-bs-toggle="tab" data-bs-target="#nav-review" type="button" role="tab" aria-controls="nav-review" aria-selected="false">Reviews (2)</button> -->
+                                
 
                                 <span id="productTabMarker" class="tp-product-details-tab-line"></span>
                               </div>

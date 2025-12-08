@@ -14,7 +14,7 @@ $this->form_validation->set_rules('pro_name', 'product name', 'required|trim');
 $this->form_validation->set_rules('brand', 'brand', 'required|trim');
 $this->form_validation->set_rules('featured', 'featured', 'required|trim');
 $this->form_validation->set_rules('highlights', 'highlights', 'required|trim');
-$this->form_validation->set_rules('discription', 'description', 'required|trim');
+$this->form_validation->set_rules('description', 'description', 'required|trim');
 $this->form_validation->set_rules('stock', 'stock', 'required|trim');
 $this->form_validation->set_rules('mrp', 'mrp', 'required|trim');
 $this->form_validation->set_rules('selling_price', 'selling price', 'required|trim');
@@ -50,6 +50,17 @@ if($check){
      $data['pro_id'] = $pro_id;
     $this->load->view('product',$data);
 }
+    }
+    public function product_by_cat($slug, $slug2 = null){
+        if(!empty($slug) && !empty($slug2)){
+            $slug = $slug2;
+        }else{
+            $slug = $slug;
+        }
+
+   $cate_id =  $this->productModel->fetch_cat($slug);
+   $product = $this->productModel->fetch_product($cate_id);
+
     }
  }
 

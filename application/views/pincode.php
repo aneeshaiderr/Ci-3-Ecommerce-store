@@ -2,7 +2,6 @@
 <html lang="en">
 
 
-<!-- Mirrored from themesdesign.in/tocly/layouts/5.3.1/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 24 Nov 2023 08:52:23 GMT -->
 <head>
 
         <meta charset="utf-8" />
@@ -10,13 +9,13 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta content="Premium Multipurpose Admin & Dashboard Template" name="description" />
         <meta content="Themesdesign" name="author" />
-<base href="<?= base_url() ?>">
-   <?php $this->load->view('links');?>
+                <base href="<?= base_url() ?>">
+                <?php $this->load->view('links');?>
 
 
     </head>
 
-  <?php $this->load->view('header');?>
+            <?php $this->load->view('header');?>
 
 
 
@@ -36,7 +35,7 @@
                                         <div class="card">
                                             <div class="card-header border-0 align-items-center d-flex pb-0">
                                                 <h4 class="card-title mb-0 flex-grow-1">Pincode</h4>
-<a href="javascript: void(0);" class="btn btn-primary waves-effect waves-light btn-sm">View More <i class="mdi mdi-arrow-right ms-1"></i></a>
+                        <a href="javascript: void(0);" class="btn btn-primary waves-effect waves-light btn-sm">View More <i class="mdi mdi-arrow-right ms-1"></i></a>
                                                                 </div>
 
                                                 </div>
@@ -90,8 +89,6 @@
                             </div>
 
                     </div>
-                    <!-- container-fluid -->
                 </div>
-                <!-- End Page-content -->
   <?php $this->load->view('footer');?>
 

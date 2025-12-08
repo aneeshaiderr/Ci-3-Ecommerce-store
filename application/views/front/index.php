@@ -1,7 +1,5 @@
 <!doctype html>
 <html class="no-js" lang="zxx">
-
-<!-- Mirrored from html.weblearnbd.net/shofy-prv/shofy/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 15 Oct 2023 08:12:47 GMT -->
 <head>
       <meta charset="utf-8">
       <meta http-equiv="x-ua-compatible" content="ie=edge">
@@ -12,16 +10,11 @@
       <!-- Place favicon.ico in the root directory -->
       <link rel="shortcut icon" type="image/x-icon" href="assets_front/img/logo/favicon.png">
        <?php $this->load->view('front/links'); ?>
-      <!-- CSS here -->
+
        </head>
    <body>
-
-
-
       <!-- pre loader area start -->
-
-      <!-- pre loader area end -->
-<?php $this->load->view('front/header');?>
+     <?php $this->load->view('front/header');?>
 
       <!-- header area end -->
 
@@ -365,7 +358,7 @@
             </div>
 
          </section>
-         <!-- slider area end -->
+
 
          <!-- product category area start -->
          <section class="tp-product-category pt-60 pb-15">
@@ -572,24 +565,9 @@
 
             </div>
          </section>
-         <!-- product area end -->
-
-
 
       </main>
-
-
-      <!-- footer area start -->
-
-      <!-- footer area end -->
-
-
-
      <?php $this->load->view('front/footer');?>
-
-
    </body>
-
-<!-- Mirrored from html.weblearnbd.net/shofy-prv/shofy/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 15 Oct 2023 08:14:29 GMT -->
 </html>
 

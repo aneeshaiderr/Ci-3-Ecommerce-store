@@ -15,10 +15,10 @@
                 </footer>
 
             </div>
-            <!-- end main content-->
+          
 
         </div>
-        <!-- END layout-wrapper -->
+
 
         <!-- Right Sidebar -->
         <div class="right-bar">

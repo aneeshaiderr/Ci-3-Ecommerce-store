@@ -3,7 +3,12 @@ defined('BASEPATH') OR exit("No direct script allowed");
 class CartModel extends CI_Model{
 
     public function get_userid(){
-        return $this->session->userdata('user_id');
+        if(!empty($this->session->userdata('login_id'))){
+            return $this->session->userdata('login_id');
+        }else{
+ return $this->session->userdata('user_id');
+        }
+
     }
     public function get_cart(){
           $q = $this->db->where(['user_id'=>$this->get_userid()])->get('ec_cart');
@@ -59,10 +64,10 @@ public function get_total(){
     if($q->num_rows()){
       $total =  $q->row()->total_price;
       if($total > 499){
-    //    return $subtotal = $total;
+
     return array('subtotal'=> $total,'grandtotal'=> $total, 'delivery'=>0);
       }else{
-        // return $subtotal = $total + 40;
+
         return array('subtotal'=>$total,'grandtotal'=> $total + 40, 'delivery'=>40);
       }
     }else{

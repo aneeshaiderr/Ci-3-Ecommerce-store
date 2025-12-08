@@ -15,6 +15,7 @@ public function __construct(){
         $data['banner'] =$this->homeModel->get_banner();
  $data['categ'] =$this->homeModel->get_categ();
   $data['products'] =$this->homeModel->get_products();
+    $data['get_category_nav'] =$this->homeModel->get_category_nav();
 
     $this->load->view('front/index', $data);
 }

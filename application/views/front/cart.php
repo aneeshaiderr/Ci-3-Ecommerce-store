@@ -2,7 +2,6 @@
 <!doctype html>
 <html class="no-js" lang="zxx">
 
-<!-- Mirrored from html.weblearnbd.net/shofy-prv/shofy/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 15 Oct 2023 08:12:47 GMT -->
 <head>
       <meta charset="utf-8">
       <meta http-equiv="x-ua-compatible" content="ie=edge">
@@ -14,12 +13,11 @@
       <link rel="shortcut icon" type="image/x-icon" href="assets_front/img/logo/favicon.png">
        <?php $this->load->view('front/links'); ?>
 
-       </head>
-   <body>
-<?php $this->load->view('front/header');?>
- <main>
+                </head>
+            <body>
+            <?php $this->load->view('front/header');?>
+            <main>
 
-         <!-- breadcrumb area start -->
          <section class="breadcrumb__area include-bg pt-95 pb-50">
             <div class="container">
                <div class="row">
@@ -35,7 +33,7 @@
                </div>
             </div>
          </section>
-         <!-- breadcrumb area end -->
+
 
          <!-- cart area start -->
          <section class="tp-cart-area pb-120">
@@ -44,17 +42,17 @@
                <div class="row">
 
                             <?php if($this->session->flashdata('succcMsg')){ ?>
-    <div class="alert alert-success">
-        <?= $this->session->flashdata('succcMsg')?>
-    </div>
-<?php } ?>
+                    <div class="alert alert-success">
+                        <?= $this->session->flashdata('succcMsg')?>
+                                </div>
+                            <?php } ?>
 
-<?php if($this->session->flashdata('errMsg')){ ?>
-    <div class="alert alert-danger">
-        <?= $this->session->flashdata('errMsg'); ?>
-    </div>
-<?php } ?>
-  <?php if(!empty($cart)):?>
+                <?php if($this->session->flashdata('errMsg')){ ?>
+                    <div class="alert alert-danger">
+                        <?= $this->session->flashdata('errMsg'); ?>
+                    </div>
+                <?php } ?>
+                <?php if(!empty($cart)):?>
                   <div class="col-xl-9 col-lg-8">
                      <div class="tp-cart-list mb-25 mr-30">
                         <table class="table">
@@ -103,34 +101,18 @@
                                        </svg>
                                        <span>Remove</span>
                                      <input type="hidden" name="up_pro_id[]"  value="<?= $arr->pro_id ?>">
-                            </a>
-
-
+                                         </a>
                                  </td>
                               </tr>
                               <?php endforeach; ?>
-
-
-
                                  <!-- action -->
-
                            </tbody>
                          </table>
                      </div>
                      <div class="tp-cart-bottom">
                         <div class="row align-items-end">
                            <div class="col-xl-6 col-md-6">
-                              <!-- <div class="tp-cart-coupon">
-                                 <form action="#">
-                                    <div class="tp-cart-coupon-input-box">
-                                       <label>Coupon Code:</label>
-                                       <div class="tp-cart-coupon-input d-flex align-items-center">
-                                          <input type="text" placeholder="Enter Coupon Code">
-                                          <button type="submit">Apply</button>
-                                       </div>
-                                    </div>
-                                 </form>
-                              </div> -->
+
                            </div>
                            <div class="col-xl-4 col-md-4">
                               <div class="tp-cart-update text-md-end">
@@ -155,32 +137,25 @@
                             <?php else:?>
                             <p>Shipping charges: <?= number_format($total['delivery'], 2) ?></p>
                             <?php endif;?>
-
                            </div>
-
-
-
-
-
                         </div>
                         <div class="tp-cart-checkout-total d-flex align-items-center justify-content-between">
                            <span>Total</span>
                            <span>	₹ <?= number_format($total['grandtotal']) ?></span>
                         </div>
                         <div class="tp-cart-checkout-proceed">
-                           <a href="checkout.html" class="tp-cart-checkout-btn w-100">Proceed to Checkout</a>
+                           <a href="checkout" class="tp-cart-checkout-btn w-100">Proceed to Checkout</a>
                         </div>
                      </div>
                   </div>
                   <?php else: ?>
                      <div class="row">
-    <div class="col-md-6">
-        <h4>No product in cart
-            <a href="" class="btn btn-outline-primary">Shop Now</a>
-        </h4>
-    </div>
-</div>
-
+                        <div class="col-md-6">
+                            <h4>No product in cart
+                                <a href="" class="btn btn-outline-primary">Shop Now</a>
+                            </h4>
+                        </div>
+                    </div>
                     <?php endif; ?>
                </div>
             </div>
@@ -188,4 +163,4 @@
          <!-- cart area end -->
 
       </main>
-<?php $this->load->view('front/footer'); ?>
+      <?php $this->load->view('front/footer'); ?>

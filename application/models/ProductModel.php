@@ -16,6 +16,24 @@ function slug($string){
   $slug = strtolower(trim(preg_replace('/[^A-Za-z0-9-]+/', '-', $string)));
 return $slug;
 }
+function fetch_cat($slug){
+  $q =$this->db->select('cate_id')->where('slug', $slug)->get('ec_category');
+  if($q->num_rows()){
+    return $q->row()->cate_id;
+  }
+}
+public function fetch_product($cate_id){
+   $this->db->where([ 'status'=>1]);
+    $this->db->like(['category'=>$cate_id]);
+   $this->db->or_like(['sub_category'=>$cate_id]);
+     $q =$this->db->get('ec_product');
+
+    if($q->num_rows()){
+        return $q->result();
+    }else{
+        return false;
+    }
+}
 }
 
 

@@ -40,20 +40,36 @@ if($q->num_rows()){
 }
 
     }
-// public function category_name($cate_id){
-//     //  $cate_id;
-//    $q = $this->db->where('cate_id', $cate_id)->get('ec_category');
-// if($q->num_rows()){
-//     return $q->row()->cate_name;
-// }else{
-//     return false;
-// }
 
-//     }
     public function product_details($slug){
         $q = $this->db->where(['slug' =>$slug, 'status'=>1])->get('ec_product');
         if($q->num_rows()){
             return $q->row();
+        }else{
+            return false;
+        }
+    }
+    public function get_category_nav(){
+        $q = $this->db->where(['status'=>1, 'parent_id'=>''])->get('ec_category');
+        if($q->num_rows()){
+            return $q->result();
+        }else{
+            return false;
+        }
+    }
+    public function get_subcat_check($cate_id){
+        $q = $this->db->where(['status'=>1, 'parent_id'=>$cate_id])->get('ec_category');
+
+        if($q->num_rows()){
+            return true;
+        }else{
+            return false;
+        }
+    }
+      public function get_subcategory($cate_id){
+        $q = $this->db->where(['status'=>1, 'parent_id'=>$cate_id])->get('ec_category');
+        if($q->num_rows()){
+            return $q->result();
         }else{
             return false;
         }

@@ -1,8 +1,6 @@
 <!doctype html>
 <html lang="en">
 
-
-<!-- Mirrored from themesdesign.in/tocly/layouts/5.3.1/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 24 Nov 2023 08:52:23 GMT -->
 <head>
 
         <meta charset="utf-8" />
@@ -800,15 +798,15 @@
                                                 </tbody>
                                             </table>
                                         </div>
-                                        <!-- end table-responsive -->
+
                                     </div>
                                 </div>
                            </div>
                         </div>
-                         <!-- END ROW -->
+
 
                     </div>
-                    <!-- container-fluid -->
+
                 </div>
-                <!-- End Page-content -->
+              
   <?php $this->load->view('footer');?>

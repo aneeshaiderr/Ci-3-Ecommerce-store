@@ -12,13 +12,13 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta content="Premium Multipurpose Admin & Dashboard Template" name="description" />
         <meta content="Themesdesign" name="author" />
-<base href="<?= base_url() ?>">
-   <?php $this->load->view('links');?>
+                <base href="<?= base_url() ?>">
+                <?php $this->load->view('links');?>
 
 
-    </head>
+                    </head>
 
-  <?php $this->load->view('header');?>
+                <?php $this->load->view('header');?>
 
 
 
@@ -28,21 +28,21 @@
                     <div class="container-fluid">
 
                     <?php if($this->session->flashdata('succcMsg')): ?>
-    <div class="alert alert-success">
-        <?= $this->session->flashdata('succcMsg'); ?>
-    </div>
-<?php endif; ?>
+                                            <div class="alert alert-success">
+                                                <?= $this->session->flashdata('succcMsg'); ?>
+                                            </div>
+                                        <?php endif; ?>
 
-<?php if($this->session->flashdata('errMsg')): ?>
-    <div class="alert alert-danger">
-        <?= $this->session->flashdata('errMsg'); ?>
-    </div>
-<?php endif; ?>
+                                        <?php if($this->session->flashdata('errMsg')): ?>
+                                            <div class="alert alert-danger">
+                                                <?= $this->session->flashdata('errMsg'); ?>
+                                            </div>
+                                        <?php endif; ?>
                                     <div class="col-xl-12">
                                         <div class="card">
                                             <div class="card-header border-0 align-items-center d-flex pb-0">
                                                 <h4 class="card-title mb-0 flex-grow-1">Product</h4>
-<a href="javascript: void(0);" class="btn btn-primary waves-effect waves-light btn-sm">View More <i class="mdi mdi-arrow-right ms-1"></i></a>
+                                    <a href="javascript: void(0);" class="btn btn-primary waves-effect waves-light btn-sm">View More <i class="mdi mdi-arrow-right ms-1"></i></a>
                                                                 </div>
 
                                                 </div>
@@ -122,13 +122,13 @@
                                                 </div>
                                                   <div class="col-md-6">
                                                     <div class="form-floating mb-3">
-                                                        <textarea class="form-select" name="discription" id="floatingSelectGrid">
+                                                        <textarea class="form-select" name="description" id="floatingSelectGrid">
 
 
                                                         </textarea>
-                                                        <label for="floatingSelectGrid">Discription</label>
+                                                        <label for="floatingSelectGrid">Description</label>
                                                     </div>
-                                                     <?= form_error('discription') ?>
+                                                     <?= form_error('description') ?>
                                                 </div>
                                                  <div class="col-md-6">
                                                     <div class="form-floating mb-3">
@@ -216,8 +216,8 @@
                             </div>
 
                     </div>
-                    <!-- container-fluid -->
+
                 </div>
-                <!-- End Page-content -->
+
   <?php $this->load->view('footer');?>
 
